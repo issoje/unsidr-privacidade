@@ -1,0 +1,116 @@
+---
+layout: default
+title: Política de Privacidade
+lang: pt-PT
+---
+
+[English version](en.html)
+
+# Política de Privacidade da UNSIDR
+
+*Última atualização: 11 de dezembro de 2026*
+
+A UNSIDR é uma app que lê o código de barras de um alimento e mostra os ingredientes, os aditivos, os alergénios e o semáforo do açúcar, da gordura e do sal. Esta política explica, em linguagem simples, que dados a app usa, para quê e com quem.
+
+**Resumo**
+- **Contas:** não pedimos nome, e-mail nem conta.
+- **Telemóvel:** não guardamos nada de forma permanente.
+- **Fotos:** só saem do telemóvel quando escolhe fotografar um rótulo, e são enviadas à Anthropic para serem lidas por IA.
+- **Publicidade e estatísticas:** não vendemos dados, não mostramos publicidade e não usamos ferramentas de estatística nem de seguimento.
+
+### 1. Quem é o responsável
+
+**Israel Jesus** é o responsável pelo tratamento dos dados.
+Contacto: **unsidr.food@gmail.com**
+
+### 2. Que dados usamos e para quê
+
+**a) Código de barras**
+- **O que acontece:** quando lê um produto, a app envia o código de barras ao **Open Food Facts**, uma base de dados pública e sem fins lucrativos de França, para obter os ingredientes e os valores nutricionais. O pedido sai diretamente do seu telemóvel, por isso o Open Food Facts também recebe o endereço IP.
+- **Base legal:** prestar o serviço que pediu.
+
+**b) Fotos do rótulo (só se as tirar)**
+- **Quando:** se o produto não estiver no Open Food Facts, ou estiver incompleto, pode fotografar a lista de ingredientes e a tabela nutricional.
+- **Para onde vão:** as fotos passam pelo nosso servidor (**Supabase**) e são enviadas à **Anthropic**, a empresa que faz o modelo de IA Claude, para a IA ler o texto do rótulo.
+- **O que guardamos:** o nosso servidor **não guarda as fotos**. Guarda só o resultado da leitura (nome do produto, ingredientes e valores nutricionais), associado ao código de barras, para que a próxima pessoa que ler o mesmo produto não precise de fotografar.
+- **Base legal:** prestar o serviço que pediu.
+
+> **Importante:** fotografe só o rótulo. Não fotografe pessoas, documentos, receitas médicas nem nada pessoal.
+
+**c) Código do aparelho**
+- **O que é:** para que ninguém abuse da leitura por IA, que tem custos, a app envia ao nosso servidor um código do aparelho. É o identificador que o iPhone ou o Android dá a esta app.
+- **O que não é:** não é o seu nome, o seu número de telefone nem o seu e-mail, e não serve para o seguir noutras apps.
+- **Para que serve:** guardamo-lo junto com o código de barras e a data de cada leitura por IA, e com a data de cada pedido de explicação de um ingrediente. Assim aplicamos os limites diários (por exemplo, 5 leituras de rótulos por dia).
+- **Base legal:** o nosso interesse legítimo em evitar abusos e manter o serviço gratuito.
+
+**d) Nomes de ingredientes**
+- **O que acontece:** quando abre a ficha de um ingrediente que ainda não conhecemos, a app envia o nome desse ingrediente (por exemplo, "farinha de arroz") ao nosso servidor, que pede à Anthropic uma explicação curta.
+- **O que guardamos:** a explicação fica guardada para a próxima vez.
+- **Base legal:** prestar o serviço que pediu.
+
+**e) Endereço IP e registos técnicos**
+- **Quem o recebe:** como em qualquer ligação à internet, o nosso servidor (Supabase) e o Open Food Facts recebem o endereço IP do seu telemóvel.
+- **O que fazemos com ele:** não o usamos para mais nada.
+- **Prazo:** os registos técnicos do servidor são apagados ao fim de pouco tempo.
+
+**f) Se nos escrever**
+- **O que acontece:** se nos enviar um e-mail, usamos o seu endereço e a sua mensagem só para lhe responder.
+
+### 3. Com quem partilhamos
+
+Não vendemos nem alugamos dados a ninguém. Só os enviamos a:
+
+| Quem | O quê | Onde |
+|---|---|---|
+| **Open Food Facts** (associação sem fins lucrativos) | Código de barras e endereço IP, para obter os dados do produto | França (UE) |
+| **Supabase** (o nosso servidor e a nossa base de dados) | Fotos (só de passagem), código do aparelho, códigos de barras, nomes de ingredientes, endereço IP | Base de dados na Irlanda (UE) |
+| **Anthropic** (inteligência artificial Claude) | Fotos do rótulo e nomes de ingredientes, sem o código do aparelho e sem o endereço IP | Estados Unidos |
+
+A **Anthropic** trata estes dados por nossa conta:
+- não os usa para treinar os seus modelos;
+- apaga-os em até 30 dias.
+
+A transferência para os Estados Unidos está protegida pelo acordo de tratamento de dados da Anthropic, com as Cláusulas Contratuais-Tipo aprovadas pela Comissão Europeia.
+
+### 4. Quanto tempo guardamos
+
+| Dado | Prazo |
+|---|---|
+| Fotos do rótulo | Não as guardamos. A Anthropic apaga-as em até 30 dias. No telemóvel, ficam só como ficheiros temporários da app |
+| Código do aparelho e registo das leituras (código de barras e data) | 30 dias |
+| Resultado da leitura por IA de um produto e explicações de ingredientes | Sem prazo. É informação sobre o produto, não sobre si, e não está associada ao seu aparelho |
+| Registos técnicos do servidor | Poucos dias |
+
+No telemóvel, a app não guarda histórico, contas nem dados pessoais.
+
+### 5. Os seus direitos
+
+Pelo RGPD, tem direito a:
+- **aceder** aos dados que temos sobre si;
+- **corrigi-los**;
+- **apagá-los**;
+- **opor-se** ao seu tratamento;
+- **limitar** o seu tratamento.
+
+Para pedir, escreva para **unsidr.food@gmail.com**.
+
+Como a app não tem contas, só conseguimos encontrar os seus dados com o **código do aparelho**, que a app mostra em **Ajuda → Sobre a UNSIDR**. Envie-o no e-mail. Respondemos no prazo de um mês.
+
+Também pode apresentar uma reclamação à **Comissão Nacional de Proteção de Dados (CNPD)**, em www.cnpd.pt.
+
+### 6. Publicidade e seguimento
+
+A UNSIDR:
+- não mostra publicidade;
+- não vende dados;
+- não usa ferramentas de estatística, de publicidade nem de seguimento entre apps e sites;
+- não usa registos automáticos de erros.
+
+### 7. Crianças
+
+A UNSIDR não se destina a crianças com menos de 13 anos e não recolhe intencionalmente dados de crianças.
+
+### 8. Alterações
+
+Se esta política mudar, atualizamos a data no topo. Se a mudança for importante, avisamos na app.
+
