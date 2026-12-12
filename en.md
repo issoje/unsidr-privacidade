@@ -40,7 +40,7 @@ Contact: **unsidr.food@gmail.com**
 **c) Device code**
 - **What it is:** to prevent abuse of the AI reading, which costs us money, the app sends our server a device code. It is the identifier that iOS or Android gives to this app.
 - **What it is not:** it isn't your name, phone number or email, and it can't be used to track you across other apps.
-- **What it's for:** we store it with the barcode and date of each AI reading, and with the date of each ingredient-explanation request. This lets us apply daily limits (for example, 5 label readings a day).
+- **What it's for:** we store it with the barcode and date of each AI reading, and with the date of each ingredient-explanation request. This lets us apply usage limits (for example, 3 photo readings per week, which reset every Monday).
 - **Legal basis:** our legitimate interest in preventing abuse and keeping the service free.
 
 **d) Ingredient names**

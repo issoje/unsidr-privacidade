@@ -40,7 +40,7 @@ Contacto: **unsidr.food@gmail.com**
 **c) Código do aparelho**
 - **O que é:** para que ninguém abuse da leitura por IA, que tem custos, a app envia ao nosso servidor um código do aparelho. É o identificador que o iPhone ou o Android dá a esta app.
 - **O que não é:** não é o seu nome, o seu número de telefone nem o seu e-mail, e não serve para o seguir noutras apps.
-- **Para que serve:** guardamo-lo junto com o código de barras e a data de cada leitura por IA, e com a data de cada pedido de explicação de um ingrediente. Assim aplicamos os limites diários (por exemplo, 5 leituras de rótulos por dia).
+- **Para que serve:** guardamo-lo junto com o código de barras e a data de cada leitura por IA, e com a data de cada pedido de explicação de um ingrediente. Assim aplicamos os limites de uso (por exemplo, 3 leituras por foto por semana, que voltam todas as segundas-feiras).
 - **Base legal:** o nosso interesse legítimo em evitar abusos e manter o serviço gratuito.
 
 **d) Nomes de ingredientes**
