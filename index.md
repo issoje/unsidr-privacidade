@@ -8,14 +8,14 @@ lang: pt-PT
 
 # Política de Privacidade da UNSIDR
 
-*Última atualização: 11 de dezembro de 2026*
+*Última atualização: 12 de dezembro de 2026*
 
 A UNSIDR é uma app que lê o código de barras de um alimento e mostra os ingredientes, os aditivos, os alergénios e o semáforo do açúcar, da gordura e do sal. Esta política explica, em linguagem simples, que dados a app usa, para quê e com quem.
 
 **Resumo**
 - **Contas:** não pedimos nome, e-mail nem conta.
 - **Telemóvel:** não guardamos nada de forma permanente.
-- **Fotos:** só saem do telemóvel quando escolhe fotografar um rótulo, e são enviadas à Anthropic para serem lidas por IA.
+- **Fotos:** só saem do telemóvel quando escolhe fotografar um rótulo (são enviadas à Anthropic para serem lidas por IA) ou enviar a foto de um produto (fica guardada e é mostrada a quem ler o mesmo produto).
 - **Publicidade e estatísticas:** não vendemos dados, não mostramos publicidade e não usamos ferramentas de estatística nem de seguimento.
 
 ### 1. Quem é o responsável
@@ -53,7 +53,16 @@ Contacto: **unsidr.food@gmail.com**
 - **O que fazemos com ele:** não o usamos para mais nada.
 - **Prazo:** os registos técnicos do servidor são apagados ao fim de pouco tempo.
 
-**f) Se nos escrever**
+**f) Foto da frente de um produto (só se a enviar)**
+- **Quando:** se um produto não tiver foto, pode tirar uma foto da frente da embalagem e enviá-la.
+- **O que guardamos:** a foto, no nosso servidor (**Supabase**), associada ao código de barras e sem prazo. **A foto é pública:** quem ler o mesmo produto na app vê-a. No futuro, poderemos enviá-la ao **Open Food Facts**, que publica as fotos dos produtos com uma licença livre.
+- **Código do aparelho:** fica junto da foto só para o limite diário de envios, e é apagado ao fim de 30 dias. Depois disso, a foto já não está ligada ao seu aparelho.
+- **Sem dados escondidos:** antes de a enviar, a app grava a foto de novo, por isso não vão dados como a localização onde foi tirada.
+- **Base legal:** o seu consentimento, ao tocar em "Tirar foto e enviar".
+
+> **Importante:** fotografe só a embalagem. Não fotografe pessoas nem nada pessoal.
+
+**g) Se nos escrever**
 - **O que acontece:** se nos enviar um e-mail, usamos o seu endereço e a sua mensagem só para lhe responder.
 
 ### 3. Com quem partilhamos
@@ -63,7 +72,7 @@ Não vendemos nem alugamos dados a ninguém. Só os enviamos a:
 | Quem | O quê | Onde |
 |---|---|---|
 | **Open Food Facts** (associação sem fins lucrativos) | Código de barras e endereço IP, para obter os dados do produto | França (UE) |
-| **Supabase** (o nosso servidor e a nossa base de dados) | Fotos (só de passagem), código do aparelho, códigos de barras, nomes de ingredientes, endereço IP | Base de dados na Irlanda (UE) |
+| **Supabase** (o nosso servidor e a nossa base de dados) | Fotos do rótulo (só de passagem), fotos da frente dos produtos (guardadas), código do aparelho, códigos de barras, nomes de ingredientes, endereço IP | Base de dados na Irlanda (UE) |
 | **Anthropic** (inteligência artificial Claude) | Fotos do rótulo e nomes de ingredientes, sem o código do aparelho e sem o endereço IP | Estados Unidos |
 
 A **Anthropic** trata estes dados por nossa conta:
@@ -77,7 +86,8 @@ A transferência para os Estados Unidos está protegida pelo acordo de tratament
 | Dado | Prazo |
 |---|---|
 | Fotos do rótulo | Não as guardamos. A Anthropic apaga-as em até 30 dias. No telemóvel, ficam só como ficheiros temporários da app |
-| Código do aparelho e registo das leituras (código de barras e data) | 30 dias |
+| Código do aparelho e registo das leituras e das fotos enviadas (código de barras e data) | 30 dias |
+| Foto da frente de um produto | Sem prazo. É pública e fica associada ao produto, não a si (o código do aparelho é apagado aos 30 dias). Se quiser que a apaguemos, escreva-nos com o código de barras |
 | Resultado da leitura por IA de um produto e explicações de ingredientes | Sem prazo. É informação sobre o produto, não sobre si, e não está associada ao seu aparelho |
 | Registos técnicos do servidor | Poucos dias |
 
@@ -113,4 +123,3 @@ A UNSIDR não se destina a crianças com menos de 13 anos e não recolhe intenci
 ### 8. Alterações
 
 Se esta política mudar, atualizamos a data no topo. Se a mudança for importante, avisamos na app.
-

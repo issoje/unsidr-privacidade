@@ -8,14 +8,14 @@ lang: en
 
 # UNSIDR Privacy Policy
 
-*Last updated: 11 December 2026*
+*Last updated: 12 December 2026*
 
 UNSIDR is an app that scans a food barcode and shows its ingredients, additives, allergens and the sugar, fat and salt traffic light. This policy explains, in plain language, what data the app uses, why, and who it goes to.
 
 **Summary**
 - **Accounts:** we don't ask for your name, email or an account.
 - **Your phone:** nothing is stored permanently.
-- **Photos:** they only leave your phone when you choose to photograph a label, and they are sent to Anthropic to be read by AI.
+- **Photos:** they only leave your phone when you choose to photograph a label (sent to Anthropic to be read by AI) or to send a product photo (stored and shown to people who scan the same product).
 - **Ads and analytics:** we don't sell data, show ads, or use analytics or tracking tools.
 
 ### 1. Who is responsible
@@ -53,7 +53,16 @@ Contact: **unsidr.food@gmail.com**
 - **What we do with it:** we don't use it for anything else.
 - **How long:** server logs are deleted after a short time.
 
-**f) If you email us**
+**f) Product front photo (only if you send one)**
+- **When:** if a product has no photo, you can take a photo of the front of the pack and send it.
+- **What we keep:** the photo, on our server (**Supabase**), linked to the barcode, with no time limit. **The photo is public:** anyone who scans the same product in the app sees it. In the future, we may send it to **Open Food Facts**, which publishes product photos under a free licence.
+- **Device code:** stored with the photo only for the daily upload limit, and deleted after 30 days. After that, the photo is no longer linked to your device.
+- **No hidden data:** before sending, the app saves the photo again, so data such as the location where it was taken is not sent.
+- **Legal basis:** your consent, when you tap "Tirar foto e enviar" (take and send photo).
+
+> **Important:** only photograph the pack. Don't photograph people or anything personal.
+
+**g) If you email us**
 - **What happens:** if you email us, we use your address and message only to reply.
 
 ### 3. Who we share data with
@@ -63,7 +72,7 @@ We never sell or rent data. We only send it to:
 | Who | What | Where |
 |---|---|---|
 | **Open Food Facts** (non-profit) | Barcode and IP address, to get product data | France (EU) |
-| **Supabase** (our server and database) | Photos (in transit only), device code, barcodes, ingredient names, IP address | Database in Ireland (EU) |
+| **Supabase** (our server and database) | Label photos (in transit only), product front photos (stored), device code, barcodes, ingredient names, IP address | Database in Ireland (EU) |
 | **Anthropic** (Claude AI) | Label photos and ingredient names, without the device code or IP address | United States |
 
 **Anthropic** processes this data on our behalf:
@@ -77,7 +86,8 @@ The transfer to the United States is covered by Anthropic's Data Processing Adde
 | Data | Period |
 |---|---|
 | Label photos | Not stored by us. Anthropic deletes them within 30 days. On the phone they only exist as temporary app files |
-| Device code and reading log (barcode and date) | 30 days |
+| Device code and log of readings and photo uploads (barcode and date) | 30 days |
+| Product front photo | No limit. It is public and linked to the product, not to you (the device code is deleted after 30 days). To have it removed, email us with the barcode |
 | AI reading result for a product, and ingredient explanations | No limit. This is information about the product, not about you, and is not linked to your device |
 | Server technical logs | A few days |
 
@@ -113,4 +123,3 @@ UNSIDR is not aimed at children under 13 and does not knowingly collect children
 ### 8. Changes
 
 If this policy changes, we'll update the date at the top. If the change is significant, we'll let you know in the app.
-
