@@ -67,7 +67,7 @@ Se estes termos mudarem, atualizamos a data no topo e **avisamos na app**.
 
 - Estes termos seguem a **lei portuguesa**. Isto **não lhe tira os direitos** que a lei do seu país lhe dá como consumidor.
 - Pode fazer uma reclamação no **Livro de Reclamações Eletrónico**, em [www.livroreclamacoes.pt](https://www.livroreclamacoes.pt).
-- Em caso de litígio, pode recorrer a uma **entidade de resolução alternativa de litígios de consumo**: **[A INDICAR: nome da entidade, site e contacto]**. Mais informação no Portal do Consumidor, em [www.consumidor.gov.pt](https://www.consumidor.gov.pt).
+- Em caso de litígio, pode recorrer a uma **entidade de resolução alternativa de litígios de consumo**: o **CNIACC – Centro Nacional de Informação e Arbitragem de Conflitos de Consumo**, em [www.arbitragemdeconsumo.org](https://www.arbitragemdeconsumo.org). Mais informação no Portal do Consumidor, em [www.consumidor.gov.pt](https://www.consumidor.gov.pt).
 
 ### 9. Contacto
 

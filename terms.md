@@ -67,7 +67,7 @@ If these terms change, we update the date at the top and **let you know in the a
 
 - These terms are governed by **Portuguese law**. This **does not take away the rights** that the law of your country gives you as a consumer.
 - You can file a complaint in the Portuguese **Electronic Complaints Book** (Livro de Reclamações Eletrónico), at [www.livroreclamacoes.pt](https://www.livroreclamacoes.pt).
-- In case of a dispute, you can turn to an **alternative consumer dispute resolution body**: **[TO BE ADDED: name of the body, website and contact]**. More information on the Portuguese Consumer Portal, at [www.consumidor.gov.pt](https://www.consumidor.gov.pt).
+- In case of a dispute, you can turn to an **alternative consumer dispute resolution body**: **CNIACC – Centro Nacional de Informação e Arbitragem de Conflitos de Consumo** (the Portuguese National Centre for Consumer Dispute Information and Arbitration), at [www.arbitragemdeconsumo.org](https://www.arbitragemdeconsumo.org). More information on the Portuguese Consumer Portal, at [www.consumidor.gov.pt](https://www.consumidor.gov.pt).
 
 ### 9. Contact
 
