@@ -9,7 +9,7 @@ permalink: /termos/
 
 # Termos de Utilização da UNSIDR
 
-*Última atualização: 12 de dezembro de 2026*
+*Última atualização: 13 de dezembro de 2026*
 
 Estes termos explicam, em linguagem simples, as regras de uso da UNSIDR. Ao usar a app, aceita estes termos.
 
@@ -57,7 +57,9 @@ Se isto acontecer, podemos limitar ou bloquear o acesso.
 
 ### 6. Conta
 
-Se criar uma conta, pode **apagá-la a qualquer momento dentro da app**. Os dados associados à conta são apagados, como explica a [Política de Privacidade](../).
+- A conta é **opcional**: a leitura grátis funciona sem conta.
+- Cria-se com o seu **e-mail e um código de 6 dígitos** enviado por e-mail, sem palavra-passe.
+- Pode **apagá-la a qualquer momento dentro da app**, em **A sua conta → Apagar conta**. A conta e os dados associados são apagados de imediato, como explica a [Política de Privacidade](../).
 
 ### 7. Alterações a estes termos
 

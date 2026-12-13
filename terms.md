@@ -9,7 +9,7 @@ permalink: /terms/
 
 # UNSIDR Terms of Use
 
-*Last updated: 12 December 2026*
+*Last updated: 13 December 2026*
 
 These terms explain, in plain language, the rules for using UNSIDR. By using the app, you accept these terms.
 
@@ -57,7 +57,9 @@ If this happens, we may limit or block access.
 
 ### 6. Account
 
-If you create an account, you can **delete it at any time inside the app**. The data linked to the account is deleted, as explained in the [Privacy Policy](../en.html).
+- The account is **optional**: free scanning works without one.
+- It is created with your **email and a 6-digit code** sent by email, with no password.
+- You can **delete it at any time inside the app**, in **Your account → Delete account**. The account and its linked data are deleted immediately, as explained in the [Privacy Policy](../en.html).
 
 ### 7. Changes to these terms
 
