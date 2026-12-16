@@ -8,139 +8,126 @@ lang: en
 
 # UNSIDR Privacy Policy
 
-*Last updated: 13 December 2026*
+*Last updated: 16 December 2026*
 
 UNSIDR is an app that scans a food barcode and shows its ingredients, additives, allergens and the sugar, fat and salt traffic light. This policy explains, in plain language, what data the app uses, why, and who it goes to.
 
 **Summary**
-- **Account:** optional. Free scanning works without one. If you create one, we only keep your email and account data (never your name or a password), and you can delete it in the app whenever you like.
-- **News by email:** only if you tick the box (it starts unticked). You can turn it off in the app.
-- **Your phone:** nothing is stored permanently, except your account session if you sign in.
-- **Photos:** they only leave your phone when you choose to photograph a label (sent to Anthropic to be read by AI) or to send a product photo (stored and shown to people who scan the same product).
-- **Ads and analytics:** we don't sell data, show ads, or use analytics or tracking tools.
+
+- **Account:** optional. Scanning products and subscribing to UNSIDR Plus work without an account.
+- **Your phone:** the app stores on your phone only what it needs to keep you signed in and to know whether your subscription is active.
+- **Photos:** they only leave your phone when you choose to photograph a label or to send a photo of a product.
+- **Payments:** they are handled by Apple. We never see your card or your payment details.
+- **Ads and analytics:** we don't sell data, we don't show ads, and we don't use analytics or tracking tools.
 
 ### 1. Who is responsible
 
-**Israel Jesus** is the data controller.
-Contact: **unsidr.food@gmail.com**
+**Israel Jesus** is the data controller. Contact: **unsidr.food@gmail.com**
 
 ### 2. What data we use and why
 
 **a) Barcode**
-- **What happens:** when you scan a product, the app sends the barcode to **Open Food Facts**, a public, non-profit food database based in France, to get the ingredients and nutrition values. The request goes straight from your phone, so Open Food Facts also receives your IP address.
-- **Legal basis:** providing the service you asked for.
+
+- When you scan a product, the app sends the barcode to **Open Food Facts**, a public, non-profit database based in France, to get the ingredients and nutrition values. The request goes from your phone, so Open Food Facts also receives your IP address.
+- Legal basis: providing the service you asked for.
 
 **b) Label photos (only if you take them)**
-- **When:** if the product isn't on Open Food Facts, or is incomplete, you can photograph the ingredient list and the nutrition table.
-- **Where they go:** the photos pass through our server (**Supabase**) and are sent to **Anthropic**, the company behind the Claude AI model, so the AI can read the label text.
-- **What we keep:** our server **does not store the photos**. It only keeps the result (product name, ingredients, nutrition values), linked to the barcode, so the next person scanning the same product doesn't need to take photos.
-- **Legal basis:** providing the service you asked for.
 
-> **Important:** only photograph the label. Don't photograph people, documents, prescriptions or anything personal.
+- If the product isn't on Open Food Facts, or its information is incomplete, you can photograph the ingredients list and the nutrition table.
+- The photos go through our server (**Supabase**) and are sent to **Anthropic**, the company behind the Claude AI model, so the AI can read the text on the label.
+- Our server **does not keep the photos**. It only keeps the result (product name, ingredients and nutrition values), linked to the barcode, for the next person who scans the same product.
+- Legal basis: providing the service you asked for.
 
-**c) Device code**
-- **What it is:** to prevent abuse of the AI reading, which costs us money, the app sends our server a device code. It is the identifier that iOS or Android gives to this app.
-- **What it is not:** it isn't your name, phone number or email, and it can't be used to track you across other apps.
-- **What it's for:** we store it with the barcode and date of each AI reading, and with the date of each ingredient-explanation request. This lets us apply usage limits (for example, 3 photo readings per week, which reset every Monday).
-- **If you sign in:** this device's code is linked to your account, so what the device already had (for example, this week's photo readings) counts towards the account. The link is deleted when you delete the account.
-- **Legal basis:** our legitimate interest in preventing abuse and keeping the service free.
+> **Important:** photograph only the label. Don't photograph people, documents, prescriptions or anything personal.
+
+**c) Device code and scan log**
+
+- To prevent abuse of AI reading, which has a cost, the app sends our server a device code: the identifier that the iPhone or Android device gives this app. It isn't your name, your phone number or your email, and it can't be used to follow you in other apps.
+- For each AI reading we keep the device code, the barcode and the date. If you have an account, we also keep the account identifier; if you subscribe without an account, the anonymous purchase identifier (see point g). This is used to count the limits: 3 free readings per week, or 20 per day and 200 per month with UNSIDR Plus.
+- Legal basis: our legitimate interest in preventing abuse and keeping free reading available.
 
 **d) Ingredient names**
-- **What happens:** when you open the page of an ingredient we don't know yet, the app sends that ingredient's name (for example, "rice flour") to our server, which asks Anthropic for a short explanation.
-- **What we keep:** the explanation is stored for next time.
-- **Legal basis:** providing the service you asked for.
 
-**e) IP address and technical logs**
-- **Who receives it:** as with any internet connection, our server (Supabase) and Open Food Facts receive your phone's IP address.
-- **What we do with it:** we don't use it for anything else.
-- **How long:** server logs are deleted after a short time.
+- When you open the card for an ingredient we don't know yet, the app sends the name of that ingredient to our server, which asks Anthropic for a short explanation. The explanation is kept for next time. For the daily limit on explanations, we also keep the device code and the date, for 30 days.
+- Legal basis: providing the service you asked for.
 
-**f) Product front photo (only if you send one)**
-- **When:** if a product has no photo, you can take a photo of the front of the pack and send it.
-- **What we keep:** the photo, on our server (**Supabase**), linked to the barcode, with no time limit. **The photo is public:** anyone who scans the same product in the app sees it. In the future, we may send it to **Open Food Facts**, which publishes product photos under a free licence.
-- **Device code:** stored with the photo only for the daily upload limit, and deleted after 30 days. After that, the photo is no longer linked to your device.
-- **No hidden data:** before sending, the app saves the photo again, so data such as the location where it was taken is not sent.
-- **Legal basis:** your consent, when you tap "Tirar foto e enviar" (take and send photo).
+**e) Photo of the front of a product (only if you send it)**
 
-> **Important:** only photograph the pack. Don't photograph people or anything personal.
+- If a product has no photo, you can photograph the front of the pack and send it.
+- The photo stays on our server, linked to the barcode, with no time limit. **The photo is public:** anyone who scans the same product in the app sees it.
+- The device code is kept with the photo only for the daily upload limit, and is deleted after 30 days.
+- Before sending, the app saves the photo again, without hidden data such as location.
+- Legal basis: your consent, when you tap "Tirar foto e enviar" (take photo and send).
 
-**g) Account (optional)**
-- **How it works:** to create an account or sign in, you enter your email and receive a **6-digit code** by email (no password). The email with the code is sent by **Resend**.
-- **What we keep:** your email, the date you created the account and last signed in, the codes of the devices linked to the account, and your choice about news. When the app has history and alerts, they will be stored in your account. We don't ask for your name or any password.
-- **Who sees it:** only you see your account data in the app. Each account is kept separate from the others.
-- **Legal basis:** providing the service you asked for when creating the account (contract).
+**f) Account (optional)**
 
-**h) News by email (only if you agree)**
-- **When:** when asking for the code, you can tick "I want to receive news by email". The box starts **unticked** and is separate from the account: you can create an account without agreeing.
-- **What we keep:** your choice and the date you agreed (as proof of consent).
-- **How to turn it off:** in **Your account → Receive news by email**, at any time, or by emailing us. Withdrawing consent doesn't affect anything done before.
-- **Legal basis:** your consent.
+- You can create an account to use UNSIDR Plus on other devices. There are two ways:
+  - **Email:** we send you a 6-digit code, with no password. The email is sent by **Resend**.
+  - **Sign in with Apple:** Apple gives us an identifier for your Apple account and an email. You can choose to hide your email: in that case we receive an Apple forwarding address. We don't ask for your name.
+- We keep your email, the account dates, the devices linked to the account and your choice about news.
+- **News by email:** only if you tick the box, which starts unticked. You can turn it off at any time in **Conta** (Account).
+- Legal basis: the contract (providing the account you asked for); for news, your consent.
 
-**i) If you email us**
-- **What happens:** if you email us, we use your address and message only to reply.
+**g) UNSIDR Plus subscription**
+
+- Payment is made through **Apple**, with your Apple account. We don't receive your card or payment details.
+- To know whether the subscription is active, we use **RevenueCat**, a service that confirms purchases with Apple. RevenueCat receives the purchase data (product, price, dates, renewal status) and an identifier: your account's, if you have an account, or an anonymous identifier created by the app, if you don't. This anonymous identifier has no name or email.
+- On our server we keep only: the product, the end date, whether it renews and whether it is a test purchase.
+- Legal basis: the contract (providing the subscription you bought).
+
+**h) IP address and technical logs**
+
+- As with any internet connection, our server, Open Food Facts and RevenueCat receive your phone's IP address. We don't use it for anything else. Technical logs are deleted after a few days.
+
+**i) If you write to us**
+
+- We use your address and your message only to reply to you.
 
 ### 3. Who we share data with
 
-We never sell or rent data. We only send it to:
+We don't sell or rent data to anyone. We only send it to these providers, who process it on our behalf:
 
 | Who | What | Where |
 |---|---|---|
-| **Open Food Facts** (non-profit) | Barcode and IP address, to get product data | France (EU) |
-| **Supabase** (our server and database) | Label photos (in transit only), product front photos (stored), device code, barcodes, ingredient names, IP address and, if you have an account, your email and account data | Database in Ireland (EU) |
-| **Anthropic** (Claude AI) | Label photos and ingredient names, without the device code or IP address | United States |
-| **Resend** (email delivery) | Your email and the 6-digit sign-in code; news, if you agreed to it | Sent from the Ireland region (EU); US company |
+| **Open Food Facts** (non-profit association) | Barcode and IP address | France (EU) |
+| **Supabase** (our server) | Label photos (in transit only), front photos, device code, account, subscription, IP address | Database in Ireland (EU); US company |
+| **Anthropic** (Claude AI) | Label photos and ingredient names, without the device code, the account or the IP address | USA |
+| **Resend** (email delivery) | Email and the sign-in code | Sent from Ireland; US company |
+| **RevenueCat** (purchase confirmation) | Account or anonymous identifier, purchase data, IP address | USA |
+| **Apple** | Subscription payment and Sign in with Apple, under Apple's policy | — |
 
-**Anthropic** processes this data on our behalf:
-- it does not use it to train its models;
-- it deletes it within 30 days.
-
-The transfer to the United States is covered by Anthropic's Data Processing Addendum, which includes the European Commission's Standard Contractual Clauses.
-
-**Resend** sends the emails from its Ireland region (EU), on our behalf and only for that purpose. As it is a US company, any access from there is covered by Resend's Data Processing Addendum, which includes the European Commission's Standard Contractual Clauses.
+Anthropic does not use this data to train models and deletes it within 30 days. Transfers to the USA are protected by these providers' data processing agreements, with the Standard Contractual Clauses approved by the European Commission.
 
 ### 4. How long we keep data
 
 | Data | Period |
 |---|---|
-| Label photos | Not stored by us. Anthropic deletes them within 30 days. On the phone they only exist as temporary app files |
-| Device code and log of readings and photo uploads (barcode and date) | 30 days |
-| Product front photo | No limit. It is public and linked to the product, not to you (the device code is deleted after 30 days). To have it removed, email us with the barcode |
-| AI reading result for a product, and ingredient explanations | No limit. This is information about the product, not about you, and is not linked to your device |
-| Account: email, dates, linked devices, news choice (and, in future, history and alerts) | Until you delete the account. When you tap **Delete account**, all of it is deleted immediately |
-| Date of consent to news | While the account exists |
-| Resend email delivery log (address and date) | A few days, according to Resend's retention periods |
-| Server technical logs | A few days |
+| Label photos | We don't keep them. Anthropic deletes them within 30 days |
+| Log of readings, sent photos and explanation requests (device code, barcode, date, account or anonymous identifier) | 30 days |
+| Photo of the front of a product | No time limit. It is public and linked to the product. To have it deleted, write to us with the barcode |
+| Results of AI readings and ingredient explanations | No time limit. This is information about the product, not about you |
+| Account (email, dates, linked devices, news) and subscription status | Until you delete the account. Deleting the account is immediate |
+| Status of a subscription bought without an account | Until 30 days after the subscription ends |
+| Server technical logs and Resend delivery logs | A few days |
 
-The app keeps no history or personal data on your phone. If you sign in, it only keeps the session (so you don't need a new code every time), which is deleted when you sign out or delete the account.
+Apple and RevenueCat keep purchase records under their own policies and legal obligations (for example, tax).
 
 ### 5. Your rights
 
-Under the GDPR, you have the right to:
-- **access** the data we hold about you;
-- **correct** it;
-- **delete** it;
-- **object** to its processing;
-- **restrict** its processing.
+Under the GDPR, you have the right to access your data, correct it, delete it, object to and restrict its processing, and to the portability of your account data.
 
-To make a request, email **unsidr.food@gmail.com**.
-
-**Deleting your account:** you can do it yourself at any time in **Your account → Delete account** (the person icon on the home screen). The account and its data are deleted immediately and permanently.
-
-If you have an account, email us from the account's address. Without an account, we can only find your data using your **device code**, shown in the app under **Help → About UNSIDR**. Include it in your email. We reply within one month.
-
-You can also complain to your data protection authority. In Portugal, that is the **CNPD** (www.cnpd.pt).
+- **Delete your account:** in the app, under **Conta → Apagar conta** (Account → Delete account). This deletes the account, the linked devices, the subscription status and the anonymous identifier linked to the account. If you signed in with Apple, we also cut the link to your Apple account.
+- **Deleting your account does not cancel your subscription.** To cancel it: iPhone Settings → your name → Subscriptions.
+- For other requests, write to **unsidr.food@gmail.com**. Without an account, we can only find you by your **device code**, which is in **Ajuda → Sobre a UNSIDR** (Help → About UNSIDR). We reply within one month.
+- You can complain to the Portuguese data protection authority, the **Comissão Nacional de Proteção de Dados (CNPD)**, at www.cnpd.pt.
 
 ### 6. Ads and tracking
 
-UNSIDR:
-- shows no ads;
-- doesn't sell data;
-- uses no analytics, advertising or cross-app tracking tools;
-- uses no automatic crash reporting.
+UNSIDR doesn't show ads, doesn't sell data, doesn't use analytics, advertising or cross-app and cross-site tracking tools, and doesn't use automatic crash reporting.
 
 ### 7. Children
 
-UNSIDR is not aimed at children under 13 and does not knowingly collect children's data. You must be at least 13 to create an account.
+UNSIDR is not aimed at children under 13 and does not knowingly collect children's data. You must be 13 or older to create an account.
 
 ### 8. Changes
 

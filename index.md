@@ -8,139 +8,126 @@ lang: pt-PT
 
 # Política de Privacidade da UNSIDR
 
-*Última atualização: 13 de dezembro de 2026*
+*Última atualização: 16 de dezembro de 2026*
 
 A UNSIDR é uma app que lê o código de barras de um alimento e mostra os ingredientes, os aditivos, os alergénios e o semáforo do açúcar, da gordura e do sal. Esta política explica, em linguagem simples, que dados a app usa, para quê e com quem.
 
 **Resumo**
-- **Conta:** é opcional. A leitura grátis funciona sem conta. Se criar uma, guardamos só o seu e-mail e os dados da conta (nunca o nome nem uma palavra-passe), e pode apagá-la na app quando quiser.
-- **Novidades por e-mail:** só se marcar a caixa (vem desmarcada). Pode desligar na app.
-- **Telemóvel:** não guardamos nada de forma permanente, a não ser a sessão da conta, se entrar.
-- **Fotos:** só saem do telemóvel quando escolhe fotografar um rótulo (são enviadas à Anthropic para serem lidas por IA) ou enviar a foto de um produto (fica guardada e é mostrada a quem ler o mesmo produto).
+
+- **Conta:** é opcional. Ler produtos e assinar o UNSIDR Plus funcionam sem conta.
+- **Telemóvel:** a app guarda no telemóvel só o necessário para manter a sessão aberta e saber se a assinatura está ativa.
+- **Fotos:** só saem do telemóvel quando escolhe fotografar um rótulo ou enviar a foto de um produto.
+- **Pagamentos:** são feitos pela Apple. Nunca vemos o seu cartão nem os seus dados de pagamento.
 - **Publicidade e estatísticas:** não vendemos dados, não mostramos publicidade e não usamos ferramentas de estatística nem de seguimento.
 
 ### 1. Quem é o responsável
 
-**Israel Jesus** é o responsável pelo tratamento dos dados.
-Contacto: **unsidr.food@gmail.com**
+**Israel Jesus** é o responsável pelo tratamento dos dados. Contacto: **unsidr.food@gmail.com**
 
 ### 2. Que dados usamos e para quê
 
 **a) Código de barras**
-- **O que acontece:** quando lê um produto, a app envia o código de barras ao **Open Food Facts**, uma base de dados pública e sem fins lucrativos de França, para obter os ingredientes e os valores nutricionais. O pedido sai diretamente do seu telemóvel, por isso o Open Food Facts também recebe o endereço IP.
-- **Base legal:** prestar o serviço que pediu.
+
+- Quando lê um produto, a app envia o código de barras ao **Open Food Facts**, uma base de dados pública e sem fins lucrativos de França, para obter os ingredientes e os valores nutricionais. O pedido sai do seu telemóvel, por isso o Open Food Facts também recebe o endereço IP.
+- Base legal: prestar o serviço que pediu.
 
 **b) Fotos do rótulo (só se as tirar)**
-- **Quando:** se o produto não estiver no Open Food Facts, ou estiver incompleto, pode fotografar a lista de ingredientes e a tabela nutricional.
-- **Para onde vão:** as fotos passam pelo nosso servidor (**Supabase**) e são enviadas à **Anthropic**, a empresa que faz o modelo de IA Claude, para a IA ler o texto do rótulo.
-- **O que guardamos:** o nosso servidor **não guarda as fotos**. Guarda só o resultado da leitura (nome do produto, ingredientes e valores nutricionais), associado ao código de barras, para que a próxima pessoa que ler o mesmo produto não precise de fotografar.
-- **Base legal:** prestar o serviço que pediu.
+
+- Se o produto não estiver no Open Food Facts, ou estiver incompleto, pode fotografar a lista de ingredientes e a tabela nutricional.
+- As fotos passam pelo nosso servidor (**Supabase**) e são enviadas à **Anthropic**, a empresa do modelo de IA Claude, para a IA ler o texto do rótulo.
+- O nosso servidor **não guarda as fotos**. Guarda só o resultado (nome do produto, ingredientes e valores nutricionais), associado ao código de barras, para a próxima pessoa que ler o mesmo produto.
+- Base legal: prestar o serviço que pediu.
 
 > **Importante:** fotografe só o rótulo. Não fotografe pessoas, documentos, receitas médicas nem nada pessoal.
 
-**c) Código do aparelho**
-- **O que é:** para que ninguém abuse da leitura por IA, que tem custos, a app envia ao nosso servidor um código do aparelho. É o identificador que o iPhone ou o Android dá a esta app.
-- **O que não é:** não é o seu nome, o seu número de telefone nem o seu e-mail, e não serve para o seguir noutras apps.
-- **Para que serve:** guardamo-lo junto com o código de barras e a data de cada leitura por IA, e com a data de cada pedido de explicação de um ingrediente. Assim aplicamos os limites de uso (por exemplo, 3 leituras por foto por semana, que voltam todas as segundas-feiras).
-- **Se entrar numa conta:** o código deste aparelho fica ligado à conta, para que o que o aparelho já tinha (por exemplo, as leituras por foto desta semana) passe a contar para a conta. A ligação é apagada quando apaga a conta.
-- **Base legal:** o nosso interesse legítimo em evitar abusos e manter o serviço gratuito.
+**c) Código do aparelho e registo das leituras**
+
+- Para evitar abusos da leitura por IA, que tem custos, a app envia ao nosso servidor um código do aparelho: o identificador que o iPhone ou o Android dá a esta app. Não é o seu nome, o seu número de telefone nem o seu e-mail, e não serve para o seguir noutras apps.
+- Em cada leitura por IA guardamos o código do aparelho, o código de barras e a data. Se tiver conta, guardamos também o identificador da conta; se assinar sem conta, o identificador anónimo da compra (ver alínea g). Isto serve para contar os limites: 3 leituras por semana grátis, ou 20 por dia e 200 por mês com o UNSIDR Plus.
+- Base legal: o nosso interesse legítimo em evitar abusos e manter a leitura grátis.
 
 **d) Nomes de ingredientes**
-- **O que acontece:** quando abre a ficha de um ingrediente que ainda não conhecemos, a app envia o nome desse ingrediente (por exemplo, "farinha de arroz") ao nosso servidor, que pede à Anthropic uma explicação curta.
-- **O que guardamos:** a explicação fica guardada para a próxima vez.
-- **Base legal:** prestar o serviço que pediu.
 
-**e) Endereço IP e registos técnicos**
-- **Quem o recebe:** como em qualquer ligação à internet, o nosso servidor (Supabase) e o Open Food Facts recebem o endereço IP do seu telemóvel.
-- **O que fazemos com ele:** não o usamos para mais nada.
-- **Prazo:** os registos técnicos do servidor são apagados ao fim de pouco tempo.
+- Quando abre a ficha de um ingrediente que ainda não conhecemos, a app envia o nome desse ingrediente ao nosso servidor, que pede à Anthropic uma explicação curta. A explicação fica guardada para a próxima vez. Para o limite de explicações por dia, guardamos também o código do aparelho e a data, durante 30 dias.
+- Base legal: prestar o serviço que pediu.
 
-**f) Foto da frente de um produto (só se a enviar)**
-- **Quando:** se um produto não tiver foto, pode tirar uma foto da frente da embalagem e enviá-la.
-- **O que guardamos:** a foto, no nosso servidor (**Supabase**), associada ao código de barras e sem prazo. **A foto é pública:** quem ler o mesmo produto na app vê-a. No futuro, poderemos enviá-la ao **Open Food Facts**, que publica as fotos dos produtos com uma licença livre.
-- **Código do aparelho:** fica junto da foto só para o limite diário de envios, e é apagado ao fim de 30 dias. Depois disso, a foto já não está ligada ao seu aparelho.
-- **Sem dados escondidos:** antes de a enviar, a app grava a foto de novo, por isso não vão dados como a localização onde foi tirada.
-- **Base legal:** o seu consentimento, ao tocar em "Tirar foto e enviar".
+**e) Foto da frente de um produto (só se a enviar)**
 
-> **Importante:** fotografe só a embalagem. Não fotografe pessoas nem nada pessoal.
+- Se um produto não tiver foto, pode fotografar a frente da embalagem e enviá-la.
+- A foto fica no nosso servidor, associada ao código de barras e sem prazo. **A foto é pública:** quem ler o mesmo produto na app vê-a.
+- O código do aparelho fica junto da foto só para o limite diário de envios, e é apagado ao fim de 30 dias.
+- Antes de enviar, a app grava a foto de novo, sem dados escondidos como a localização.
+- Base legal: o seu consentimento, ao tocar em «Tirar foto e enviar».
 
-**g) Conta (opcional)**
-- **Como funciona:** para criar uma conta, ou entrar nela, escreve o seu e-mail e recebe um **código de 6 dígitos** por e-mail (sem palavra-passe). O e-mail com o código é enviado pelo **Resend**.
-- **O que guardamos:** o seu e-mail, a data em que criou a conta e em que entrou pela última vez, os códigos dos aparelhos ligados à conta e a sua escolha sobre as novidades. Quando a app tiver histórico e alertas, ficam guardados na sua conta. Não pedimos o nome nem nenhuma palavra-passe.
-- **Quem vê:** só a própria pessoa vê os dados da sua conta na app. Cada conta está separada das outras.
-- **Base legal:** prestar o serviço que pediu ao criar a conta (contrato).
+**f) Conta (opcional)**
 
-**h) Novidades por e-mail (só se aceitar)**
-- **Quando:** ao pedir o código, pode marcar a caixa "Quero receber novidades por e-mail". A caixa vem **desmarcada** e é independente da conta: pode criar conta sem aceitar.
-- **O que guardamos:** a sua escolha e a data em que aceitou (como prova do consentimento).
-- **Como desligar:** em **A sua conta → Receber novidades por e-mail**, a qualquer momento, ou escrevendo-nos. Retirar o consentimento não afeta o que foi feito antes.
-- **Base legal:** o seu consentimento.
+- Pode criar conta para usar o UNSIDR Plus noutros aparelhos. Há duas formas:
+  - **Email:** enviamos um código de 6 dígitos, sem palavra-passe. O email é enviado pela **Resend**.
+  - **Continuar com Apple:** a Apple dá-nos um identificador da sua conta Apple e um email. Pode escolher esconder o seu email: nesse caso recebemos um endereço de reencaminhamento da Apple. Não pedimos o seu nome.
+- Guardamos o email, as datas da conta, os aparelhos ligados à conta e a sua escolha sobre as novidades.
+- **Novidades por email:** só se marcar a caixa, que vem desmarcada. Pode desligá-las a qualquer momento em Conta.
+- Base legal: o contrato (prestar a conta que pediu); para as novidades, o seu consentimento.
+
+**g) Assinatura UNSIDR Plus**
+
+- O pagamento é feito pela **Apple**, com a sua conta Apple. Não recebemos o cartão nem os dados de pagamento.
+- Para saber se a assinatura está ativa, usamos a **RevenueCat**, um serviço que confirma as compras junto da Apple. A RevenueCat recebe os dados da compra (produto, preço, datas, estado da renovação) e um identificador: o da sua conta, se tiver conta, ou um identificador anónimo criado pela app, se não tiver. Este identificador anónimo não tem nome nem email.
+- No nosso servidor guardamos só: o produto, a data de fim, se renova e se é uma compra de teste.
+- Base legal: o contrato (prestar a assinatura que comprou).
+
+**h) Endereço IP e registos técnicos**
+
+- Como em qualquer ligação à internet, o nosso servidor, o Open Food Facts e a RevenueCat recebem o endereço IP do seu telemóvel. Não o usamos para mais nada. Os registos técnicos são apagados ao fim de poucos dias.
 
 **i) Se nos escrever**
-- **O que acontece:** se nos enviar um e-mail, usamos o seu endereço e a sua mensagem só para lhe responder.
+
+- Usamos o seu endereço e a sua mensagem só para lhe responder.
 
 ### 3. Com quem partilhamos
 
-Não vendemos nem alugamos dados a ninguém. Só os enviamos a:
+Não vendemos nem alugamos dados a ninguém. Só os enviamos a estes prestadores, que os tratam por nossa conta:
 
 | Quem | O quê | Onde |
 |---|---|---|
-| **Open Food Facts** (associação sem fins lucrativos) | Código de barras e endereço IP, para obter os dados do produto | França (UE) |
-| **Supabase** (o nosso servidor e a nossa base de dados) | Fotos do rótulo (só de passagem), fotos da frente dos produtos (guardadas), código do aparelho, códigos de barras, nomes de ingredientes, endereço IP e, se tiver conta, o seu e-mail e os dados da conta | Base de dados na Irlanda (UE) |
-| **Anthropic** (inteligência artificial Claude) | Fotos do rótulo e nomes de ingredientes, sem o código do aparelho e sem o endereço IP | Estados Unidos |
-| **Resend** (envio de e-mails) | O seu e-mail e o código de 6 dígitos para entrar; as novidades, se as aceitar | Envio na região da Irlanda (UE); empresa dos Estados Unidos |
+| **Open Food Facts** (associação sem fins lucrativos) | Código de barras e endereço IP | França (UE) |
+| **Supabase** (o nosso servidor) | Fotos do rótulo (só de passagem), fotos da frente, código do aparelho, conta, assinatura, endereço IP | Base de dados na Irlanda (UE); empresa dos EUA |
+| **Anthropic** (IA Claude) | Fotos do rótulo e nomes de ingredientes, sem o código do aparelho, sem a conta e sem o endereço IP | EUA |
+| **Resend** (envio de emails) | Email e o código de entrada | Envio a partir da Irlanda; empresa dos EUA |
+| **RevenueCat** (confirmação das compras) | Identificador da conta ou anónimo, dados da compra, endereço IP | EUA |
+| **Apple** | Pagamento da assinatura e login com Apple, segundo a política da Apple | — |
 
-A **Anthropic** trata estes dados por nossa conta:
-- não os usa para treinar os seus modelos;
-- apaga-os em até 30 dias.
-
-A transferência para os Estados Unidos está protegida pelo acordo de tratamento de dados da Anthropic, com as Cláusulas Contratuais-Tipo aprovadas pela Comissão Europeia.
-
-O **Resend** envia os e-mails a partir da região da Irlanda (UE), por nossa conta e só para esse fim. Como é uma empresa dos Estados Unidos, qualquer acesso a partir de lá está protegido pelo acordo de tratamento de dados do Resend, com as Cláusulas Contratuais-Tipo aprovadas pela Comissão Europeia.
+A Anthropic não usa estes dados para treinar modelos e apaga-os em até 30 dias. As transferências para os EUA estão protegidas pelos acordos de tratamento de dados destes prestadores, com as Cláusulas Contratuais-Tipo aprovadas pela Comissão Europeia.
 
 ### 4. Quanto tempo guardamos
 
 | Dado | Prazo |
 |---|---|
-| Fotos do rótulo | Não as guardamos. A Anthropic apaga-as em até 30 dias. No telemóvel, ficam só como ficheiros temporários da app |
-| Código do aparelho e registo das leituras e das fotos enviadas (código de barras e data) | 30 dias |
-| Foto da frente de um produto | Sem prazo. É pública e fica associada ao produto, não a si (o código do aparelho é apagado aos 30 dias). Se quiser que a apaguemos, escreva-nos com o código de barras |
-| Resultado da leitura por IA de um produto e explicações de ingredientes | Sem prazo. É informação sobre o produto, não sobre si, e não está associada ao seu aparelho |
-| Conta: e-mail, datas, aparelhos ligados, escolha das novidades (e, no futuro, histórico e alertas) | Até apagar a conta. Ao tocar em **Apagar conta**, tudo isto é apagado de imediato |
-| Data do consentimento das novidades | Enquanto a conta existir |
-| Registo do envio dos e-mails no Resend (endereço e data) | Poucos dias, segundo os prazos do Resend |
-| Registos técnicos do servidor | Poucos dias |
+| Fotos do rótulo | Não as guardamos. A Anthropic apaga-as em até 30 dias |
+| Registo das leituras, das fotos enviadas e dos pedidos de explicação (código do aparelho, código de barras, data, conta ou identificador anónimo) | 30 dias |
+| Foto da frente de um produto | Sem prazo. É pública e fica associada ao produto. Para a apagarmos, escreva-nos com o código de barras |
+| Resultado das leituras por IA e explicações de ingredientes | Sem prazo. É informação sobre o produto, não sobre si |
+| Conta (email, datas, aparelhos ligados, novidades) e estado da assinatura | Até apagar a conta. Apagar a conta é imediato |
+| Estado de uma assinatura feita sem conta | Até 30 dias depois de a assinatura acabar |
+| Registos técnicos do servidor e registos de envio da Resend | Poucos dias |
 
-No telemóvel, a app não guarda histórico nem dados pessoais. Se entrar numa conta, guarda só a sessão (para não ter de pedir um código sempre), que é apagada ao terminar a sessão ou apagar a conta.
+A Apple e a RevenueCat guardam os registos das compras segundo as suas próprias políticas e obrigações legais (por exemplo, fiscais).
 
 ### 5. Os seus direitos
 
-Pelo RGPD, tem direito a:
-- **aceder** aos dados que temos sobre si;
-- **corrigi-los**;
-- **apagá-los**;
-- **opor-se** ao seu tratamento;
-- **limitar** o seu tratamento.
+Pelo RGPD, tem direito a aceder aos seus dados, corrigi-los, apagá-los, opor-se ao tratamento e limitá-lo, e à portabilidade dos dados da conta.
 
-Para pedir, escreva para **unsidr.food@gmail.com**.
-
-**Apagar a conta:** pode fazê-lo sozinho, a qualquer momento, em **A sua conta → Apagar conta** (o ícone de pessoa no ecrã inicial). A conta e os dados dela são apagados de imediato e de vez.
-
-Se tiver conta, escreva-nos a partir do e-mail da conta. Sem conta, só conseguimos encontrar os seus dados com o **código do aparelho**, que a app mostra em **Ajuda → Sobre a UNSIDR**. Envie-o no e-mail. Respondemos no prazo de um mês.
-
-Também pode apresentar uma reclamação à **Comissão Nacional de Proteção de Dados (CNPD)**, em www.cnpd.pt.
+- **Apagar a conta:** na app, em Conta → Apagar conta. Apaga a conta, os aparelhos ligados, o estado da assinatura e o identificador anónimo ligado à conta. Se entrou com a Apple, cortamos também a ligação à sua conta Apple.
+- **Apagar a conta não cancela a assinatura.** Para a cancelar: Definições do iPhone → o seu nome → Assinaturas.
+- Para os outros pedidos, escreva para **unsidr.food@gmail.com**. Sem conta, só o encontramos pelo **código do aparelho**, que está em Ajuda → Sobre a UNSIDR. Respondemos no prazo de um mês.
+- Pode reclamar à **Comissão Nacional de Proteção de Dados (CNPD)**, em www.cnpd.pt.
 
 ### 6. Publicidade e seguimento
 
-A UNSIDR:
-- não mostra publicidade;
-- não vende dados;
-- não usa ferramentas de estatística, de publicidade nem de seguimento entre apps e sites;
-- não usa registos automáticos de erros.
+A UNSIDR não mostra publicidade, não vende dados, não usa ferramentas de estatística, de publicidade nem de seguimento entre apps e sites, e não usa registos automáticos de erros.
 
 ### 7. Crianças
 
-A UNSIDR não se destina a crianças com menos de 13 anos e não recolhe intencionalmente dados de crianças. Para criar uma conta, deve ter pelo menos 13 anos.
+A UNSIDR não se destina a menores de 13 anos e não recolhe intencionalmente dados de crianças. Para criar conta, é preciso ter 13 anos ou mais.
 
 ### 8. Alterações
 
