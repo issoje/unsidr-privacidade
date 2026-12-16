@@ -54,7 +54,9 @@ UNSIDR is an app that scans a food barcode and shows its ingredients, additives,
 **e) Photo of the front of a product (only if you send it)**
 
 - If a product has no photo, you can photograph the front of the pack and send it.
-- The photo stays on our server, linked to the barcode, with no time limit. **The photo is public:** anyone who scans the same product in the app sees it.
+- The photo stays on our server, linked to the barcode. **Before other people can see it, we review the photo.** While it waits for review, only you see it, on your device.
+- **If it is approved, it becomes public, with no time limit:** anyone who scans the same product in the app sees it. **If it is rejected, it is deleted.**
+- For the review, we receive the photo and the barcode by email (sent by **Resend**), without the device code.
 - The device code is kept with the photo only for the daily upload limit, and is deleted after 30 days.
 - Before sending, the app saves the photo again, without hidden data such as location.
 - Legal basis: your consent, when you tap "Tirar foto e enviar" (take photo and send).
@@ -92,7 +94,7 @@ We don't sell or rent data to anyone. We only send it to these providers, who pr
 | **Open Food Facts** (non-profit association) | Barcode and IP address | France (EU) |
 | **Supabase** (our server) | Label photos (in transit only), front photos, device code, account, subscription, IP address | Database in Ireland (EU); US company |
 | **Anthropic** (Claude AI) | Label photos and ingredient names, without the device code, the account or the IP address | USA |
-| **Resend** (email delivery) | Email and the sign-in code | Sent from Ireland; US company |
+| **Resend** (email delivery) | Email and the sign-in code; front photos sent in, so we can review them | Sent from Ireland; US company |
 | **RevenueCat** (purchase confirmation) | Account or anonymous identifier, purchase data, IP address | USA |
 | **Apple** | Subscription payment and Sign in with Apple, under Apple's policy | — |
 
@@ -104,7 +106,7 @@ Anthropic does not use this data to train models and deletes it within 30 days. 
 |---|---|
 | Label photos | We don't keep them. Anthropic deletes them within 30 days |
 | Log of readings, sent photos and explanation requests (device code, barcode, date, account or anonymous identifier) | 30 days |
-| Photo of the front of a product | No time limit. It is public and linked to the product. To have it deleted, write to us with the barcode |
+| Photo of the front of a product | Awaiting review: until it is reviewed. Approved: no time limit, it is public and linked to the product (to have it deleted, write to us with the barcode). Rejected: deleted |
 | Results of AI readings and ingredient explanations | No time limit. This is information about the product, not about you |
 | Account (email, dates, linked devices, news) and subscription status | Until you delete the account. Deleting the account is immediate |
 | Status of a subscription bought without an account | Until 30 days after the subscription ends |

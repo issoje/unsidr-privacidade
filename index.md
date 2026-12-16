@@ -54,7 +54,9 @@ A UNSIDR é uma app que lê o código de barras de um alimento e mostra os ingre
 **e) Foto da frente de um produto (só se a enviar)**
 
 - Se um produto não tiver foto, pode fotografar a frente da embalagem e enviá-la.
-- A foto fica no nosso servidor, associada ao código de barras e sem prazo. **A foto é pública:** quem ler o mesmo produto na app vê-a.
+- A foto fica no nosso servidor, associada ao código de barras. **Antes de ficar visível para outras pessoas, a foto é revista por nós.** Enquanto espera pela revisão, só a vê no seu aparelho.
+- **Se for aprovada, fica pública e sem prazo:** quem ler o mesmo produto na app vê-a. **Se for rejeitada, é apagada.**
+- Para a revisão, recebemos a foto e o código de barras por e-mail (enviado pela **Resend**), sem o código do aparelho.
 - O código do aparelho fica junto da foto só para o limite diário de envios, e é apagado ao fim de 30 dias.
 - Antes de enviar, a app grava a foto de novo, sem dados escondidos como a localização.
 - Base legal: o seu consentimento, ao tocar em «Tirar foto e enviar».
@@ -92,7 +94,7 @@ Não vendemos nem alugamos dados a ninguém. Só os enviamos a estes prestadores
 | **Open Food Facts** (associação sem fins lucrativos) | Código de barras e endereço IP | França (UE) |
 | **Supabase** (o nosso servidor) | Fotos do rótulo (só de passagem), fotos da frente, código do aparelho, conta, assinatura, endereço IP | Base de dados na Irlanda (UE); empresa dos EUA |
 | **Anthropic** (IA Claude) | Fotos do rótulo e nomes de ingredientes, sem o código do aparelho, sem a conta e sem o endereço IP | EUA |
-| **Resend** (envio de emails) | Email e o código de entrada | Envio a partir da Irlanda; empresa dos EUA |
+| **Resend** (envio de emails) | Email e o código de entrada; fotos da frente enviadas, para as revermos | Envio a partir da Irlanda; empresa dos EUA |
 | **RevenueCat** (confirmação das compras) | Identificador da conta ou anónimo, dados da compra, endereço IP | EUA |
 | **Apple** | Pagamento da assinatura e login com Apple, segundo a política da Apple | — |
 
@@ -104,7 +106,7 @@ A Anthropic não usa estes dados para treinar modelos e apaga-os em até 30 dias
 |---|---|
 | Fotos do rótulo | Não as guardamos. A Anthropic apaga-as em até 30 dias |
 | Registo das leituras, das fotos enviadas e dos pedidos de explicação (código do aparelho, código de barras, data, conta ou identificador anónimo) | 30 dias |
-| Foto da frente de um produto | Sem prazo. É pública e fica associada ao produto. Para a apagarmos, escreva-nos com o código de barras |
+| Foto da frente de um produto | Por rever: até ser revista. Aprovada: sem prazo, é pública e fica associada ao produto (para a apagarmos, escreva-nos com o código de barras). Rejeitada: apagada |
 | Resultado das leituras por IA e explicações de ingredientes | Sem prazo. É informação sobre o produto, não sobre si |
 | Conta (email, datas, aparelhos ligados, novidades) e estado da assinatura | Até apagar a conta. Apagar a conta é imediato |
 | Estado de uma assinatura feita sem conta | Até 30 dias depois de a assinatura acabar |
