@@ -8,7 +8,7 @@ lang: pt-PT
 
 # Política de Privacidade da UNSIDR
 
-*Última atualização: 16 de dezembro de 2026*
+*Última atualização: 20 de dezembro de 2026*
 
 A UNSIDR é uma app que lê o código de barras de um alimento e mostra os ingredientes, os aditivos, os alergénios e o semáforo do açúcar, da gordura e do sal. Esta política explica, em linguagem simples, que dados a app usa, para quê e com quem.
 
@@ -17,8 +17,8 @@ A UNSIDR é uma app que lê o código de barras de um alimento e mostra os ingre
 - **Conta:** é opcional. Ler produtos e assinar o UNSIDR Plus funcionam sem conta.
 - **Telemóvel:** a app guarda no telemóvel só o necessário para manter a sessão aberta e saber se a assinatura está ativa.
 - **Fotos:** só saem do telemóvel quando escolhe fotografar um rótulo ou enviar a foto de um produto.
-- **Pagamentos:** são feitos pela Apple. Nunca vemos o seu cartão nem os seus dados de pagamento.
-- **Publicidade e estatísticas:** não vendemos dados, não mostramos publicidade e não usamos ferramentas de estatística nem de seguimento.
+- **Pagamentos:** são feitos pela loja: a Apple no iPhone, a Google Play no Android. Nunca vemos o seu cartão nem os seus dados de pagamento.
+- **Publicidade e estatísticas:** não vendemos dados, não mostramos publicidade e não fazemos estatísticas nem seguimento. No Android, o leitor de códigos de barras da Google envia-lhe alguns dados técnicos (ver ponto 2, alínea j).
 
 ### 1. Quem é o responsável
 
@@ -72,8 +72,8 @@ A UNSIDR é uma app que lê o código de barras de um alimento e mostra os ingre
 
 **g) Assinatura UNSIDR Plus**
 
-- O pagamento é feito pela **Apple**, com a sua conta Apple. Não recebemos o cartão nem os dados de pagamento.
-- Para saber se a assinatura está ativa, usamos a **RevenueCat**, um serviço que confirma as compras junto da Apple. A RevenueCat recebe os dados da compra (produto, preço, datas, estado da renovação) e um identificador: o da sua conta, se tiver conta, ou um identificador anónimo criado pela app, se não tiver. Este identificador anónimo não tem nome nem email.
+- O pagamento é feito pela loja: no iPhone, pela **Apple**, com a sua conta Apple; no Android, pela **Google Play**, com a sua conta Google. Não recebemos o cartão nem os dados de pagamento.
+- Para saber se a assinatura está ativa, usamos a **RevenueCat**, um serviço que confirma as compras junto da Apple ou da Google. A RevenueCat recebe os dados da compra (produto, preço, datas, estado da renovação) e um identificador: o da sua conta, se tiver conta, ou um identificador anónimo criado pela app, se não tiver. Este identificador anónimo não tem nome nem email.
 - No nosso servidor guardamos só: o produto, a data de fim, se renova e se é uma compra de teste.
 - Base legal: o contrato (prestar a assinatura que comprou).
 
@@ -84,6 +84,13 @@ A UNSIDR é uma app que lê o código de barras de um alimento e mostra os ingre
 **i) Se nos escrever**
 
 - Usamos o seu endereço e a sua mensagem só para lhe responder.
+
+**j) Leitor de códigos de barras no Android (ML Kit, da Google)**
+
+- No Android, a app lê os códigos de barras com o **ML Kit**, uma ferramenta da Google. A imagem da câmara é analisada no telemóvel e não é enviada à Google.
+- O ML Kit envia à Google dados técnicos: modelo do telemóvel e versão do Android, nome e versão da app, um identificador desta instalação (que não serve para o identificar a si), tempos de resposta e códigos de erro. A Google usa-os para diagnóstico e estatísticas de utilização do ML Kit. Nós não os recebemos.
+- No iPhone, a app não usa o ML Kit.
+- Base legal: o nosso interesse legítimo em ter um leitor de códigos que funcione bem.
 
 ### 3. Com quem partilhamos
 
@@ -96,7 +103,8 @@ Não vendemos nem alugamos dados a ninguém. Só os enviamos a estes prestadores
 | **Anthropic** (IA Claude) | Fotos do rótulo e nomes de ingredientes, sem o código do aparelho, sem a conta e sem o endereço IP | EUA |
 | **Resend** (envio de emails) | Email e o código de entrada; fotos da frente enviadas, para as revermos | Envio a partir da Irlanda; empresa dos EUA |
 | **RevenueCat** (confirmação das compras) | Identificador da conta ou anónimo, dados da compra, endereço IP | EUA |
-| **Apple** | Pagamento da assinatura e login com Apple, segundo a política da Apple | — |
+| **Apple** (iPhone) | Pagamento da assinatura e login com Apple, segundo a política da Apple | — |
+| **Google** (Android) | Pagamento da assinatura na Google Play e dados técnicos do ML Kit, segundo a política da Google | — |
 
 A Anthropic não usa estes dados para treinar modelos e apaga-os em até 30 dias. As transferências para os EUA estão protegidas pelos acordos de tratamento de dados destes prestadores, com as Cláusulas Contratuais-Tipo aprovadas pela Comissão Europeia.
 
@@ -112,20 +120,20 @@ A Anthropic não usa estes dados para treinar modelos e apaga-os em até 30 dias
 | Estado de uma assinatura feita sem conta | Até 30 dias depois de a assinatura acabar |
 | Registos técnicos do servidor e registos de envio da Resend | Poucos dias |
 
-A Apple e a RevenueCat guardam os registos das compras segundo as suas próprias políticas e obrigações legais (por exemplo, fiscais).
+A Apple, a Google e a RevenueCat guardam os registos das compras, e a Google guarda os dados técnicos do ML Kit, segundo as suas próprias políticas e obrigações legais (por exemplo, fiscais).
 
 ### 5. Os seus direitos
 
 Pelo RGPD, tem direito a aceder aos seus dados, corrigi-los, apagá-los, opor-se ao tratamento e limitá-lo, e à portabilidade dos dados da conta.
 
 - **Apagar a conta:** na app, em Conta → Apagar conta. Apaga a conta, os aparelhos ligados, o estado da assinatura e o identificador anónimo ligado à conta. Se entrou com a Apple, cortamos também a ligação à sua conta Apple. Se já não tem a app, veja como pedir por email em [Apagar a conta](apagar-conta/).
-- **Apagar a conta não cancela a assinatura.** Para a cancelar: Definições do iPhone → o seu nome → Assinaturas.
+- **Apagar a conta não cancela a assinatura.** Para a cancelar: no iPhone, Definições → o seu nome → Assinaturas; no Android, Google Play → ícone do seu perfil → Pagamentos e subscrições → Subscrições.
 - Para os outros pedidos, escreva para **unsidr.food@gmail.com**. Sem conta, só o encontramos pelo **código do aparelho**, que está em Ajuda → Sobre a UNSIDR. Respondemos no prazo de um mês.
 - Pode reclamar à **Comissão Nacional de Proteção de Dados (CNPD)**, em www.cnpd.pt.
 
 ### 6. Publicidade e seguimento
 
-A UNSIDR não mostra publicidade, não vende dados, não usa ferramentas de estatística, de publicidade nem de seguimento entre apps e sites, e não usa registos automáticos de erros.
+A UNSIDR não mostra publicidade, não vende dados, não usa ferramentas de publicidade nem de seguimento entre apps e sites, e não recolhe estatísticas de utilização nem registos automáticos de erros para nós. A única exceção são os dados técnicos que o ML Kit envia à Google no Android (ver ponto 2, alínea j).
 
 ### 7. Crianças
 

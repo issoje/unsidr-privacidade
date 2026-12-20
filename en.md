@@ -8,7 +8,7 @@ lang: en
 
 # UNSIDR Privacy Policy
 
-*Last updated: 16 December 2026*
+*Last updated: 20 December 2026*
 
 UNSIDR is an app that scans a food barcode and shows its ingredients, additives, allergens and the sugar, fat and salt traffic light. This policy explains, in plain language, what data the app uses, why, and who it goes to.
 
@@ -17,8 +17,8 @@ UNSIDR is an app that scans a food barcode and shows its ingredients, additives,
 - **Account:** optional. Scanning products and subscribing to UNSIDR Plus work without an account.
 - **Your phone:** the app stores on your phone only what it needs to keep you signed in and to know whether your subscription is active.
 - **Photos:** they only leave your phone when you choose to photograph a label or to send a photo of a product.
-- **Payments:** they are handled by Apple. We never see your card or your payment details.
-- **Ads and analytics:** we don't sell data, we don't show ads, and we don't use analytics or tracking tools.
+- **Payments:** they are handled by the store: Apple on iPhone, Google Play on Android. We never see your card or your payment details.
+- **Ads and analytics:** we don't sell data, we don't show ads, and we don't do analytics or tracking. On Android, Google's barcode scanner sends Google some technical data (see section 2, item j).
 
 ### 1. Who is responsible
 
@@ -72,8 +72,8 @@ UNSIDR is an app that scans a food barcode and shows its ingredients, additives,
 
 **g) UNSIDR Plus subscription**
 
-- Payment is made through **Apple**, with your Apple account. We don't receive your card or payment details.
-- To know whether the subscription is active, we use **RevenueCat**, a service that confirms purchases with Apple. RevenueCat receives the purchase data (product, price, dates, renewal status) and an identifier: your account's, if you have an account, or an anonymous identifier created by the app, if you don't. This anonymous identifier has no name or email.
+- Payment is made through the store: on iPhone, through **Apple**, with your Apple account; on Android, through **Google Play**, with your Google account. We don't receive your card or payment details.
+- To know whether the subscription is active, we use **RevenueCat**, a service that confirms purchases with Apple or Google. RevenueCat receives the purchase data (product, price, dates, renewal status) and an identifier: your account's, if you have an account, or an anonymous identifier created by the app, if you don't. This anonymous identifier has no name or email.
 - On our server we keep only: the product, the end date, whether it renews and whether it is a test purchase.
 - Legal basis: the contract (providing the subscription you bought).
 
@@ -84,6 +84,13 @@ UNSIDR is an app that scans a food barcode and shows its ingredients, additives,
 **i) If you write to us**
 
 - We use your address and your message only to reply to you.
+
+**j) Barcode scanner on Android (ML Kit, by Google)**
+
+- On Android, the app reads barcodes with **ML Kit**, a Google tool. The camera image is analysed on your phone and is not sent to Google.
+- ML Kit sends Google technical data: phone model and Android version, app name and version, an identifier for this installation (not intended to identify you), response times and error codes. Google uses it for diagnostics and usage analytics of ML Kit. We don't receive it.
+- On iPhone, the app doesn't use ML Kit.
+- Legal basis: our legitimate interest in having a barcode scanner that works well.
 
 ### 3. Who we share data with
 
@@ -96,7 +103,8 @@ We don't sell or rent data to anyone. We only send it to these providers, who pr
 | **Anthropic** (Claude AI) | Label photos and ingredient names, without the device code, the account or the IP address | USA |
 | **Resend** (email delivery) | Email and the sign-in code; front photos sent in, so we can review them | Sent from Ireland; US company |
 | **RevenueCat** (purchase confirmation) | Account or anonymous identifier, purchase data, IP address | USA |
-| **Apple** | Subscription payment and Sign in with Apple, under Apple's policy | — |
+| **Apple** (iPhone) | Subscription payment and Sign in with Apple, under Apple's policy | — |
+| **Google** (Android) | Subscription payment on Google Play and ML Kit technical data, under Google's policy | — |
 
 Anthropic does not use this data to train models and deletes it within 30 days. Transfers to the USA are protected by these providers' data processing agreements, with the Standard Contractual Clauses approved by the European Commission.
 
@@ -112,20 +120,20 @@ Anthropic does not use this data to train models and deletes it within 30 days. 
 | Status of a subscription bought without an account | Until 30 days after the subscription ends |
 | Server technical logs and Resend delivery logs | A few days |
 
-Apple and RevenueCat keep purchase records under their own policies and legal obligations (for example, tax).
+Apple, Google and RevenueCat keep purchase records, and Google keeps the ML Kit technical data, under their own policies and legal obligations (for example, tax).
 
 ### 5. Your rights
 
 Under the GDPR, you have the right to access your data, correct it, delete it, object to and restrict its processing, and to the portability of your account data.
 
 - **Delete your account:** in the app, under **Conta → Apagar conta** (Account → Delete account). This deletes the account, the linked devices, the subscription status and the anonymous identifier linked to the account. If you signed in with Apple, we also cut the link to your Apple account. If you no longer have the app, see how to ask by email in [Delete your account](delete-account/).
-- **Deleting your account does not cancel your subscription.** To cancel it: iPhone Settings → your name → Subscriptions.
+- **Deleting your account does not cancel your subscription.** To cancel it: on iPhone, Settings → your name → Subscriptions; on Android, Google Play → your profile icon → Payments & subscriptions → Subscriptions.
 - For other requests, write to **unsidr.food@gmail.com**. Without an account, we can only find you by your **device code**, which is in **Ajuda → Sobre a UNSIDR** (Help → About UNSIDR). We reply within one month.
 - You can complain to the Portuguese data protection authority, the **Comissão Nacional de Proteção de Dados (CNPD)**, at www.cnpd.pt.
 
 ### 6. Ads and tracking
 
-UNSIDR doesn't show ads, doesn't sell data, doesn't use analytics, advertising or cross-app and cross-site tracking tools, and doesn't use automatic crash reporting.
+UNSIDR doesn't show ads, doesn't sell data, doesn't use advertising or cross-app and cross-site tracking tools, and doesn't collect usage analytics or automatic crash reports for us. The only exception is the technical data that ML Kit sends to Google on Android (see section 2, item j).
 
 ### 7. Children
 
