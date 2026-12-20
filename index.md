@@ -118,7 +118,7 @@ A Apple e a RevenueCat guardam os registos das compras segundo as suas próprias
 
 Pelo RGPD, tem direito a aceder aos seus dados, corrigi-los, apagá-los, opor-se ao tratamento e limitá-lo, e à portabilidade dos dados da conta.
 
-- **Apagar a conta:** na app, em Conta → Apagar conta. Apaga a conta, os aparelhos ligados, o estado da assinatura e o identificador anónimo ligado à conta. Se entrou com a Apple, cortamos também a ligação à sua conta Apple.
+- **Apagar a conta:** na app, em Conta → Apagar conta. Apaga a conta, os aparelhos ligados, o estado da assinatura e o identificador anónimo ligado à conta. Se entrou com a Apple, cortamos também a ligação à sua conta Apple. Se já não tem a app, veja como pedir por email em [Apagar a conta](apagar-conta/).
 - **Apagar a conta não cancela a assinatura.** Para a cancelar: Definições do iPhone → o seu nome → Assinaturas.
 - Para os outros pedidos, escreva para **unsidr.food@gmail.com**. Sem conta, só o encontramos pelo **código do aparelho**, que está em Ajuda → Sobre a UNSIDR. Respondemos no prazo de um mês.
 - Pode reclamar à **Comissão Nacional de Proteção de Dados (CNPD)**, em www.cnpd.pt.

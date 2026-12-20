@@ -118,7 +118,7 @@ Apple and RevenueCat keep purchase records under their own policies and legal ob
 
 Under the GDPR, you have the right to access your data, correct it, delete it, object to and restrict its processing, and to the portability of your account data.
 
-- **Delete your account:** in the app, under **Conta → Apagar conta** (Account → Delete account). This deletes the account, the linked devices, the subscription status and the anonymous identifier linked to the account. If you signed in with Apple, we also cut the link to your Apple account.
+- **Delete your account:** in the app, under **Conta → Apagar conta** (Account → Delete account). This deletes the account, the linked devices, the subscription status and the anonymous identifier linked to the account. If you signed in with Apple, we also cut the link to your Apple account. If you no longer have the app, see how to ask by email in [Delete your account](delete-account/).
 - **Deleting your account does not cancel your subscription.** To cancel it: iPhone Settings → your name → Subscriptions.
 - For other requests, write to **unsidr.food@gmail.com**. Without an account, we can only find you by your **device code**, which is in **Ajuda → Sobre a UNSIDR** (Help → About UNSIDR). We reply within one month.
 - You can complain to the Portuguese data protection authority, the **Comissão Nacional de Proteção de Dados (CNPD)**, at www.cnpd.pt.

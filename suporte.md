@@ -35,7 +35,7 @@ Tem uma dúvida ou um problema? Escreva-nos para **unsidr.food@gmail.com**. Resp
 ### Conta
 
 - A conta é **opcional**. Para entrar, toque no **ícone da pessoa** no ecrã inicial e use **Continuar com Apple** ou o seu e-mail (recebe um código de 6 dígitos, sem palavra-passe).
-- **Apagar a conta:** toque no ícone da pessoa e depois em **Apagar conta**. A conta e os dados associados são apagados de imediato.
+- **Apagar a conta:** toque no ícone da pessoa e depois em **Apagar conta**. A conta e os dados associados são apagados de imediato. Se já não tem a app, veja [como pedir por email](../apagar-conta/).
 - **Apagar a conta não cancela a assinatura.** Cancele-a nas Definições do iPhone (ver acima).
 
 ### Privacidade

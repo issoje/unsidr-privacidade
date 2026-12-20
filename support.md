@@ -37,7 +37,7 @@ The app is in Portuguese. Below, the names on the screen are in Portuguese, with
 ### Account
 
 - The account is **optional**. To sign in, tap the **person icon** on the home screen and use **Sign in with Apple** or your email (you get a 6-digit code, no password).
-- **Delete your account:** tap the person icon and then **Apagar conta** (Delete account). The account and its linked data are deleted immediately.
+- **Delete your account:** tap the person icon and then **Apagar conta** (Delete account). The account and its linked data are deleted immediately. If you no longer have the app, see [how to ask by email](../delete-account/).
 - **Deleting your account does not cancel your subscription.** Cancel it in iPhone Settings (see above).
 
 ### Privacy
